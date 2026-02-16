@@ -1,0 +1,42 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 10px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.item {
+  background-color: #ffd700; 
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+
+.item:nth-child(1)
+ { 
+  grid-column: span 12; 
+}
+.item:nth-child(2), .item:nth-child(3) 
+{
+   grid-column: span 6; 
+}
+.item:nth-child(4), .item:nth-child(5), .item:nth-child(6) 
+{ 
+ grid-column: span 4; 
+}
+.item:nth-child(n+7):nth-child(-n+10) 
+{ 
+  grid-column: span 3; 
+}
+.item:nth-child(n+11):nth-child(-n+16) 
+{
+ grid-column: span 2; 
+}
+.item:nth-child(n+17) 
+{
+   grid-column: span 1; 
+}
